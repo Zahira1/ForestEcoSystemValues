@@ -1,0 +1,134 @@
+  
+
+  
+.icon-button{
+  float: right
+}
+.table 
+{
+margin-bottom: 0rem !important;
+}
+.totalColumn
+{
+    background-color: #9f8785 !important;
+    font-weight: bold !important;
+}
+.onlyGray
+{
+  background:  #d3d2d2;
+  font-size: 18px !important;
+
+}
+
+.greyGradient
+{
+    background:  linear-gradient(90deg, rgba(211,210,210,1) 53%, rgba(244,247,246,0.7511379551820728) 82%);
+}
+
+.tab-nav-active-indicator, .tab-nav-active-indicator-container, .tab-nav-active-indicator:focus, .tab-nav-active-indicator-container:focus
+{
+    display: none !important;  
+}
+.centeredBoldBigTableText
+{
+  text-align: center !important;
+  vertical-align: middle !important;
+  font-size: 17px !important;
+  /* font-weight: bold !important; */
+}
+.italicized
+{
+  font-style: italic;
+}
+.bolded, .AOIUrban, .AOI
+{
+  font-size: 17px !important;
+  font-weight: bold !important;
+}
+.centeredTableText
+{
+  text-align: center !important;
+  vertical-align: middle !important;
+  font-size: 17px !important;
+}
+.tabtitle
+{
+width: 170px;
+display: table-cell !important;
+}
+
+.calcitetabnav
+{
+    position: inherit !important;
+    background-color: #d3d2d2  !important;
+}
+.calcite-tab, .calcitetab
+{
+  overflow-x: hidden !important;
+  background-color: white !important;
+  padding-block: 0rem !important;
+
+}
+#Print-container
+{
+  padding-top: 10px
+}
+#Stats-container, #Print-container, .calcitepanel, #basemapMainDiv, #Layers-container
+{
+
+   /* background-color: rgba(255, 255, 255, 0.6); */
+
+  background-color: white !important;
+}
+ :root {
+  --calcite-ui-background: transparent !important;
+  --calcite-ui-foreground-1:  #d3d2d2 !important;
+  --calcite-ui-border-1: #9f8785 !important;
+}  
+.calcite-tab
+{
+  overflow-x: hidden !important;
+
+}
+.table th {
+    text-transform: capitalize !important;
+    padding-top: 0.02rem !important;
+    padding-bottom: 0.02rem !important;
+    padding-left: 0.3rem !important; 
+    /* padding-right: 0.2rem !important; */
+   font-size: 16px ; 
+    border-left: 0px !important;
+    border-right: 0px !important;
+   
+}
+.table td {
+
+  padding-top: 0.02rem !important;
+  padding-bottom: 0.02rem !important;
+  padding-left: 0.3rem !important; 
+  /* padding-right: 0.2rem !important; */
+  font-size: 0.9375rem;
+  border-left: 0px !important;
+  border-right: 0px !important;
+ 
+}
+.valuesColumn
+{
+  padding-right: 0.8rem !important; 
+  text-align: end !important;
+}
+.tablefooter{
+    font-weight: bold
+}
+
+.calcitetab
+{
+    background-color: #9f8785 !important;
+}
+.tabheadertext
+{
+   
+    font-size: 18px;
+    font-weight: bolder;
+}
+

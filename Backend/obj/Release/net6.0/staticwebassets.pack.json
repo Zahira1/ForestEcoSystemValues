@@ -1,0 +1,145 @@
+{
+  "Files": [
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\reports\\FEV_04-05-2023_093401.docx",
+      "PackagePath": "staticwebassets\\reports\\FEV_04-05-2023_093401.docx"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\reports\\FEV_04-05-2023_100415.docx",
+      "PackagePath": "staticwebassets\\reports\\FEV_04-05-2023_100415.docx"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\reports\\FEV_04-05-2023_101536.pdf",
+      "PackagePath": "staticwebassets\\reports\\FEV_04-05-2023_101536.pdf"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\reports\\FEV_04-05-2023_102420.pdf",
+      "PackagePath": "staticwebassets\\reports\\FEV_04-05-2023_102420.pdf"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\reports\\FEV_04-05-2023_103337.docx",
+      "PackagePath": "staticwebassets\\reports\\FEV_04-05-2023_103337.docx"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\reports\\FEV_04-05-2023_103506.pdf",
+      "PackagePath": "staticwebassets\\reports\\FEV_04-05-2023_103506.pdf"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\reports\\FEV_04-05-2023_103734.pdf",
+      "PackagePath": "staticwebassets\\reports\\FEV_04-05-2023_103734.pdf"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\reports\\FEV_04-05-2023_104235.pdf",
+      "PackagePath": "staticwebassets\\reports\\FEV_04-05-2023_104235.pdf"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\reports\\FEV_04-05-2023_104852.pdf",
+      "PackagePath": "staticwebassets\\reports\\FEV_04-05-2023_104852.pdf"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\reports\\FEV_04-05-2023_110106.pdf",
+      "PackagePath": "staticwebassets\\reports\\FEV_04-05-2023_110106.pdf"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\reports\\FEV_04-05-2023_110216.pdf",
+      "PackagePath": "staticwebassets\\reports\\FEV_04-05-2023_110216.pdf"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\reports\\FEV_04-05-2023_110655.pdf",
+      "PackagePath": "staticwebassets\\reports\\FEV_04-05-2023_110655.pdf"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\reports\\FEV_04-05-2023_110819.pdf",
+      "PackagePath": "staticwebassets\\reports\\FEV_04-05-2023_110819.pdf"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\reports\\FEV_04-05-2023_111108.pdf",
+      "PackagePath": "staticwebassets\\reports\\FEV_04-05-2023_111108.pdf"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\reports\\FEV_04-05-2023_112218.pdf",
+      "PackagePath": "staticwebassets\\reports\\FEV_04-05-2023_112218.pdf"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\reports\\FEV_04-05-2023_112554.pdf",
+      "PackagePath": "staticwebassets\\reports\\FEV_04-05-2023_112554.pdf"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\reports\\FEV_04-05-2023_113437.docx",
+      "PackagePath": "staticwebassets\\reports\\FEV_04-05-2023_113437.docx"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\reports\\FEV_04-05-2023_113938.pdf",
+      "PackagePath": "staticwebassets\\reports\\FEV_04-05-2023_113938.pdf"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\reports\\FEV_04-05-2023_114005.docx",
+      "PackagePath": "staticwebassets\\reports\\FEV_04-05-2023_114005.docx"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\reports\\FEV_04-05-2023_114507.pdf",
+      "PackagePath": "staticwebassets\\reports\\FEV_04-05-2023_114507.pdf"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\reports\\FEV_04-05-2023_134633.pdf",
+      "PackagePath": "staticwebassets\\reports\\FEV_04-05-2023_134633.pdf"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\reports\\FEV_04-05-2023_135502.pdf",
+      "PackagePath": "staticwebassets\\reports\\FEV_04-05-2023_135502.pdf"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\reports\\FEV_04-05-2023_150438.pdf",
+      "PackagePath": "staticwebassets\\reports\\FEV_04-05-2023_150438.pdf"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\reports\\FEV_04-05-2023_150901.pdf",
+      "PackagePath": "staticwebassets\\reports\\FEV_04-05-2023_150901.pdf"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\reports\\FEV_04-05-2023_154733.pdf",
+      "PackagePath": "staticwebassets\\reports\\FEV_04-05-2023_154733.pdf"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\reports\\FEV_04-06-2023_163038.docx",
+      "PackagePath": "staticwebassets\\reports\\FEV_04-06-2023_163038.docx"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\template\\fev1.docx",
+      "PackagePath": "staticwebassets\\template\\fev1.docx"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\template\\template_changes.docx",
+      "PackagePath": "staticwebassets\\template\\template_changes.docx"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\template\\template_original.docx",
+      "PackagePath": "staticwebassets\\template\\template_original.docx"
+    },
+    {
+      "Id": "E:\\Projects\\ForestEcosystemValuesData\\FEV_Report\\wwwroot\\template\\~$fev1.docx",
+      "PackagePath": "staticwebassets\\template\\~$fev1.docx"
+    },
+    {
+      "Id": "obj\\Release\\net6.0\\staticwebassets\\msbuild.FEV_Report.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Release\\net6.0\\staticwebassets\\msbuild.build.FEV_Report.props",
+      "PackagePath": "build\\FEV_Report.props"
+    },
+    {
+      "Id": "obj\\Release\\net6.0\\staticwebassets\\msbuild.buildMultiTargeting.FEV_Report.props",
+      "PackagePath": "buildMultiTargeting\\FEV_Report.props"
+    },
+    {
+      "Id": "obj\\Release\\net6.0\\staticwebassets\\msbuild.buildTransitive.FEV_Report.props",
+      "PackagePath": "buildTransitive\\FEV_Report.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

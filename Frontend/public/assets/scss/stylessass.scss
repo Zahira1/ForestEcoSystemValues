@@ -1,0 +1,28 @@
+// @import "node_modules/calcite-web/dist/sass/calcite-web";
+// @import '../../../node_modules/normalize.css/normalize.css';
+// @import 'variables';
+// @import "../node_modules/font-awesome-sass/assets/stylesheets/font-awesome";
+// @import "node_modules/calcite-web/dist/sass/calcite-web";
+// @import "@esri/calcite-components/dist/calcite/calcite.css";
+@import "node_modules/calcite-web/dist/sass/calcite-web";
+
+$red-bg : rgb(149, 255, 0);
+p {
+    background-color: $red-bg;
+}
+
+#header-title {
+    color: pink;
+    background-color: yellow;
+    font-size: 25px;
+}
+html{
+    background-color: blue !important;
+}
+$font-stack: Helvetica, sans-serif;
+$primary-color: #333;
+
+body {
+  font: 100% $font-stack;
+  color: $primary-color;
+}

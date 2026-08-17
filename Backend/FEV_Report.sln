@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33205.214
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FEV_Report", "FEV_Report.csproj", "{B112873A-7B83-488A-89F7-D3A955EA3A26}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B112873A-7B83-488A-89F7-D3A955EA3A26}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B112873A-7B83-488A-89F7-D3A955EA3A26}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B112873A-7B83-488A-89F7-D3A955EA3A26}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B112873A-7B83-488A-89F7-D3A955EA3A26}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5040BFD0-8C81-4FD8-9B04-29F9B87E7A4C}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,52 @@
+export const excludedKeysU = [
+    "uAcres",
+    "uTotal",
+    "uCarbonSequestration",
+    "uCanopyAcres",
+    "uAirPollutionReduction",
+    "uAvoidedEmissions",
+    "uEnergySavings",
+    "uHealthBiodiversity",
+    "uHealthObesityStroke",
+    "uUrbanTotal",
+    "uPropertyValue"
+  ];
+  export const excludedKeysR = [
+    "rAcres",
+    "rTotal",
+    "rForestAcres"
+  ];
+
+export const tableClassesToRemoveValues = [
+  'AOIUrban',
+  'uAcres',
+  'aoiUrbanForestAcres', 
+  'uBiodiversity',
+  'uClimate',
+  'uCultural',
+  'uEconomic',
+  'uHumanHealth',
+  'uWatershed',
+  'uTotal',
+  'AOI',
+  'rAcres',
+  'aoiRuralForestAcres',
+  'rBiodiversity',
+  'rClimate',
+  'rCultural',
+  'rWatershed',
+  'rTotal',
+  "rForestAcres",
+  "uCanopyAcres",
+  "AOITotal",
+  "totalAcres",
+  "rTotalForestAcres",
+  "uTotalCanopyAcres",
+  "Biod_totalDollars",
+  "Clim_totalDollars",
+  "Cult_totalDollars",
+  "Econ_totalDollars",
+  "Huma_totalDollars",
+  "Wate_totalDollars",
+  "SumDollars"
+];

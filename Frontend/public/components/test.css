@@ -1,0 +1,5 @@
+p, .beforeClass, .page
+{
+    color: red !important;
+    background-color: aqua !important;
+}

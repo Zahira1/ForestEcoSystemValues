@@ -1,0 +1,48 @@
+{
+  "version": 2,
+  "dgSpecHash": "70zkiL56oCs=",
+  "success": true,
+  "projectFilePath": "D:\\Application\\TexasForestInfoOriginal\\ForestEcosystemValues\\Backend\\FEV_Report.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\shraddha.sharma\\.nuget\\packages\\documentformat.openxml\\3.5.1\\documentformat.openxml.3.5.1.nupkg.sha512",
+    "C:\\Users\\shraddha.sharma\\.nuget\\packages\\documentformat.openxml.framework\\3.5.1\\documentformat.openxml.framework.3.5.1.nupkg.sha512",
+    "C:\\Users\\shraddha.sharma\\.nuget\\packages\\microsoft.extensions.apidescription.server\\10.0.0\\microsoft.extensions.apidescription.server.10.0.0.nupkg.sha512",
+    "C:\\Users\\shraddha.sharma\\.nuget\\packages\\microsoft.openapi\\2.7.5\\microsoft.openapi.2.7.5.nupkg.sha512",
+    "C:\\Users\\shraddha.sharma\\.nuget\\packages\\microsoft.win32.systemevents\\10.0.11\\microsoft.win32.systemevents.10.0.11.nupkg.sha512",
+    "C:\\Users\\shraddha.sharma\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512",
+    "C:\\Users\\shraddha.sharma\\.nuget\\packages\\openxmlpowertools\\4.5.3.2\\openxmlpowertools.4.5.3.2.nupkg.sha512",
+    "C:\\Users\\shraddha.sharma\\.nuget\\packages\\swashbuckle.aspnetcore\\10.2.3\\swashbuckle.aspnetcore.10.2.3.nupkg.sha512",
+    "C:\\Users\\shraddha.sharma\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\10.2.3\\swashbuckle.aspnetcore.swagger.10.2.3.nupkg.sha512",
+    "C:\\Users\\shraddha.sharma\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\10.2.3\\swashbuckle.aspnetcore.swaggergen.10.2.3.nupkg.sha512",
+    "C:\\Users\\shraddha.sharma\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\10.2.3\\swashbuckle.aspnetcore.swaggerui.10.2.3.nupkg.sha512",
+    "C:\\Users\\shraddha.sharma\\.nuget\\packages\\system.drawing.common\\10.0.11\\system.drawing.common.10.0.11.nupkg.sha512",
+    "C:\\Users\\shraddha.sharma\\.nuget\\packages\\system.io.packaging\\10.0.2\\system.io.packaging.10.0.2.nupkg.sha512",
+    "C:\\Users\\shraddha.sharma\\.nuget\\packages\\system.management.automation.dll\\10.0.10586\\system.management.automation.dll.10.0.10586.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Package 'OpenXmlPowerTools 4.5.3.2' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net10.0'. This package may not be fully compatible with your project.",
+      "projectPath": "D:\\Application\\TexasForestInfoOriginal\\ForestEcosystemValues\\Backend\\FEV_Report.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Application\\TexasForestInfoOriginal\\ForestEcosystemValues\\Backend\\FEV_Report.csproj",
+      "libraryId": "OpenXmlPowerTools",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Package 'System.Management.Automation.dll 10.0.10586' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net10.0'. This package may not be fully compatible with your project.",
+      "projectPath": "D:\\Application\\TexasForestInfoOriginal\\ForestEcosystemValues\\Backend\\FEV_Report.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Application\\TexasForestInfoOriginal\\ForestEcosystemValues\\Backend\\FEV_Report.csproj",
+      "libraryId": "System.Management.Automation.dll",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
