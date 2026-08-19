@@ -17,7 +17,7 @@ export function generateReport(isMobile, basemapGallery, event, countiesLayer, B
     }, 3000);
    
   }
-  var printServiceUrl = "https://gis2dev.tfs.tamu.edu/arcgis/rest/services/ForestEcosytemValue/WebMaptoPNG/GPServer/WebMaptoPNG";
+  var printServiceUrl = "https://gis2.tfs.tamu.edu/arcgis/rest/services/ForestEcoSystemValues/WebMaptoPNG/GPServer/WebMaptoPNG";
   const params = new PrintParameters({
     view: view
   });
@@ -34,7 +34,7 @@ export function generateReport(isMobile, basemapGallery, event, countiesLayer, B
   function callErrorMessage(error) {
     Swal.fire({
       allowOutsideClick: false,
-      html: "<span style='padding-top: 12px'>An error occurred:</span><p>'" + error.message + "'</p> <p> Contact technical support at iwilson@tfs.tamu.edu</p>"
+      html: "<span style='padding-top: 12px'>An error occurred:</span><p>'" + error.message + "'</p> <p> Contact technical support </p>"
     });
     resetToolsPanel(document, isMobile);
     hideSpinner(document);
@@ -73,8 +73,8 @@ export function generateReport(isMobile, basemapGallery, event, countiesLayer, B
       });
      // console.log(objJSON)
    //const url = "https://texasforestinfo.tamu.edu/ForestEcosystemValues/FEVReport/FEVReport/CreatePDFReport";
-    const url = 'https://localhost:7078/FEVReport/CreatePDFReport';
-    //  const url = 'https://txfidev.tfs.tamu.edu/ForestEcosystemValuesBackend/FEVReport/FEVReport/CreatePDFReport';
+    //const url = 'https://localhost:7078/FEVReport/CreatePDFReport';
+      const url = 'https://txfidev.tfs.tamu.edu/ForestEcosystemValuesBackend/FEVReport/CreatePDFReport';
       fetch(url, {
           method: 'POST',
           body: body,

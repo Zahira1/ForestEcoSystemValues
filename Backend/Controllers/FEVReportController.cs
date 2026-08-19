@@ -15,13 +15,15 @@ namespace FEV_Report.Controllers
     {
         private readonly ILogger<FEVReportController> _logger;
         private readonly ApiSettings _settings;
-        public FEVReportController(ILogger<FEVReportController> logger, IOptions<ApiSettings> settings)
+        private readonly IConfiguration _config;
+        public FEVReportController(ILogger<FEVReportController> logger, IOptions<ApiSettings> settings, IConfiguration config)
         {
             _logger = logger;
             _settings = settings.Value;
+            _config = config;
         }
-/*        NEEDS THIS TO WORK WITH CORS, BUT COMMENT IT FROM HERE AND 
-            FROM PROGRAM.CS IF APP DOMAIN IS SAME AS WEB API DOMAIN*/
+        /*        NEEDS THIS TO WORK WITH CORS, BUT COMMENT IT FROM HERE AND 
+                    FROM PROGRAM.CS IF APP DOMAIN IS SAME AS WEB API DOMAIN*/
         [EnableCors("_myAllowSpecificOrigins")]
         [HttpPost("CreatePDFReport")]
         public ActionResult<SaveFileResult> CreatePDFReport([FromBody] dynamic content)
@@ -36,26 +38,26 @@ namespace FEV_Report.Controllers
             var exObjExpandoObject2 = JsonConvert.DeserializeObject<ExpandoObject>(deserializedObj.ToString(), converter) as dynamic;
             dynamic deserializedObjSummaryResults = exObjExpandoObject2.summaryReportResults;
             Dictionary<string, string> summaryValuesDict = new Dictionary<string, string>();
-                  string json = Newtonsoft.Json.JsonConvert.SerializeObject(deserializedObjSummaryResults);
+            string json = Newtonsoft.Json.JsonConvert.SerializeObject(deserializedObjSummaryResults);
             System.Diagnostics.Debug.WriteLine(json);
             // enumerating over it exposes the Properties and Values as a KeyValuePair
-            foreach (KeyValuePair<string, object> kvp in deserializedObjSummaryResults) 
+            foreach (KeyValuePair<string, object> kvp in deserializedObjSummaryResults)
             {
                 var keyValue = kvp.Value.ToString();
-               
-                 if (keyValue == "0")
-                    {
+
+                if (keyValue == "0")
+                {
                     keyValue = "0.0";
-                     }
-                summaryValuesDict.Add("ZZ"+ kvp.Key.ToString() + "ZZ", keyValue);
-               /* System.Diagnostics.Debug.WriteLine("{0} = {1}", kvp.Key, kvp.Value);*/
+                }
+                summaryValuesDict.Add("ZZ" + kvp.Key.ToString() + "ZZ", keyValue);
+                /* System.Diagnostics.Debug.WriteLine("{0} = {1}", kvp.Key, kvp.Value);*/
             }
-            var targetPdfName = pdf.CreatePDFReport(summaryValuesDict, mapURL, serverAddr, _settings);
+            var targetPdfName = pdf.CreatePDFReport(summaryValuesDict, mapURL, serverAddr, _settings, _config);
             var returnResponse = new SaveFileResult();
             returnResponse.FileName = targetPdfName;
             ReportUtils reportUtils = new ReportUtils();
             reportUtils.DeleteOldFiles();
             return returnResponse;
-    }
+        }
     }
 }

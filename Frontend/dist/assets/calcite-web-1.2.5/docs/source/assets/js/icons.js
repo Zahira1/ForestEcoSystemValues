@@ -1,0 +1,1 @@
+document.querySelector(".js-icon-filter").addEventListener("input",function(e){var t;(t=document.querySelectorAll(".js-icon"),Array.prototype.slice.call(t)).map(function(e){return e.classList.add("hide"),e}).filter(function(t){var n,r;return n=t.querySelector(".js-icon-name"),r=e.target.value,n.textContent.indexOf(r)>-1}).map(function(e){return e.classList.remove("hide"),e})});

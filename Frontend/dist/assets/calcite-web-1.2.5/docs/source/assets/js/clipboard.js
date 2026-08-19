@@ -1,0 +1,1 @@
+var Clipboard,clipboard=new Clipboard(".js-copy-to-clipboard");

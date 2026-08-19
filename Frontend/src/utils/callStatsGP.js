@@ -10,7 +10,7 @@ export async function CallStatsGP(featureLayer, isMobile, sketchViewModel, featu
   sessionStorage.removeItem('StatsObject');
   var isTooSmallMessage = ""
     // const gpUrl = "https://tfsgis-dfe02.tfs.tamu.edu/arcgis/rest/services/ForestEcosystemValues/FEVStatsTEST17/GPServer/FEVStats";
-    const gpUrl = "https://gis2dev.tfs.tamu.edu/arcgis/rest/services/ForestEcosytemValue/CalculateStat/GPServer/CalculateStat";
+    const gpUrl = "https://gis2.tfs.tamu.edu/arcgis/rest/services/ForestEcoSystemValues/CalculateStat/GPServer/CalculateStat";
     const gpParams = {
       polygonFeatureset: featureSet,
      };

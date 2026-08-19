@@ -1,0 +1,1 @@
+import*as dom from"../helpers/dom";import*as event from"../helpers/event";import bus from"../helpers/bus";function selectNav(){bus.on("selectnav:bind",function(){e.forEach(function(e){event.add(e,"change",n)})});var e=dom.findElements(".js-select-nav");function n(e){window.location.assign(e.currentTarget.value)}bus.emit("selectnav:bind")}export default selectNav;

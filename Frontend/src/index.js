@@ -65,7 +65,7 @@ let layerListSlider;
 // let tableExpand;
 let basemapDiv = document.getElementById("basemapMainDiv");
 //let mainLayersURL = "https://tfsgis-dfe02.tfs.tamu.edu/arcgis/rest/services/ForestEcosystemValues/ForestEcoValuesDisplayMapLayers/MapServer"
-let mainLayersURL = "https://gis2dev.tfs.tamu.edu/arcgis/rest/services/ForestEcosytemValue/ForestEcosystemValuesMapLayers/MapServer"
+let mainLayersURL = "https://gis2.tfs.tamu.edu/arcgis/rest/services/ForestEcoSystemValues/ForestEcosystemValuesMapLayers/MapServer"
 const countiesLayer = new MapImageLayer({
   title: "Counties",
   url:mainLayersURL,

@@ -14,7 +14,7 @@ export async function callExportPNGGP(featureSet)  {
     // this one works for the data, but it is missing the sum of per acres values,
     // const gpUrl = "https://tfsgis-dfe02.tfs.tamu.edu/arcgis/rest/services/ForestEcosystemValues/FEVGP_NEW2/GPServer/Script%201";
 
-    const gpUrl = "https://gis2dev.tfs.tamu.edu/arcgis/rest/services/ForestEcosytemValue/WebMaptoPNG/GPServer/WebMaptoPNG";
+    const gpUrl = "https://gis2.tfs.tamu.edu/arcgis/rest/services/ForestEcoSystemValues/WebMaptoPNG/GPServer/WebMaptoPNG";
     document.getElementById('loading-image').src = "assets/images/TreeCycle.gif"
     document.getElementById('loading-text').innerText = "Processing..."
 

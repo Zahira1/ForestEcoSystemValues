@@ -43,7 +43,7 @@ export default function printMap(event, view, sketchLayer, LayerList, document) 
       //  console.log(`${event.target.id} button clicked`);
        let printButtonId = event.target.id
      
-var printServiceUrl = "https://gis2dev.tfs.tamu.edu/arcgis/rest/services/ForestEcosytemValue/ExportMapTool/GPServer/ExportMapTool";
+var printServiceUrl = "https://gis2.tfs.tamu.edu/arcgis/rest/services/ForestEcoSystemValues/ExportMapTool/GPServer/ExportMapTool";
  //var printServiceUrl = "https://tfsgis-dfe02.tfs.tamu.edu/arcgis/rest/services/ForestEcosystemValues/FEVPrintMapLaptop3/GPServer/FEVPrintMap";
       
        var hasBoundaryYesOrNO = sketchLayer.graphics.length == 0 ? "No" : "Yes";

@@ -2,7 +2,7 @@ import MapImageLayer from "@arcgis/core/layers/MapImageLayer";
 import GroupLayer from "@arcgis/core/layers/GroupLayer";
 import getSubLayers from './createSubLayers.js';
 //var mainLayerURL = "https://tfsgis-dfe02.tfs.tamu.edu/arcgis/rest/services/ForestEcosystemValues/ForestEcoValuesDisplayMapLayers/MapServer";
-var mainLayerURL = "https://gis2dev.tfs.tamu.edu/arcgis/rest/services/ForestEcosytemValue/ForestEcosystemValuesMapLayers/MapServer";
+var mainLayerURL = "https://gis2.tfs.tamu.edu/arcgis/rest/services/ForestEcoSystemValues/ForestEcosystemValuesMapLayers/MapServer";
 export default class allLayers {
  
   static getmapImageLayers() {

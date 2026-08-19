@@ -1,0 +1,1 @@
+var months=["January","February","March","April","May","June","July","August","September","October","November","December"];module.exports=function(e){require("child_process").exec('git log --pretty=format:"%ad" -n 1',function(r,t){var a=new Date(t.trim()),u=`${months[a.getMonth()]} ${a.getDate()}, ${a.getFullYear()}`;return e(r,{pushed_at:u})})};

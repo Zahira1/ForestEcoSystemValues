@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FEV_Report")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+81e9bfc10fce24dfc1cd6d22a30d3bb0909201b3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4d30eb8dde9cd0b33fee7d1b0d079b6840bd854a")]
 [assembly: System.Reflection.AssemblyProductAttribute("FEV_Report")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FEV_Report")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

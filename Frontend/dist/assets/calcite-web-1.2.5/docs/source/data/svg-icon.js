@@ -1,0 +1,1 @@
+var path=require("path"),fs=require("fs");module.exports=function(e){return fs.readdir("lib/img/icons/ui",function(i,n){n=n.filter(function(e){return e.indexOf("svg")>-1}).map(function(e){return{name:path.basename(e,".svg"),source:fs.readFileSync("lib/img/icons/ui/"+e,"utf8")}}),e(i,n)})};

@@ -1,0 +1,1 @@
+var scssToJson=require("scss-to-json"),path=require("path"),colors=scssToJson("lib/sass/calcite-web/base/_colors.scss");module.exports=function(s){s(null,colors)};

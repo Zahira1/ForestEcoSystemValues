@@ -1,0 +1,1 @@
+var path=require("path"),fs=require("fs");module.exports=function(r){return fs.readdir("lib/img/icons/social",function(e,n){n=n.filter(function(r){return r.indexOf("svg")>-1}).map(function(r){return path.basename(r,".svg")}),r(e,n)})};
